@@ -493,9 +493,12 @@ footer
 
 ```
 ## OUTPUT:
-![alt text](<../Screenshot 2026-12-02 190902.png>)
-![alt text](<../Screenshot 2026-12-02 190916.png>)
-![alt text](<../Screenshot 2026-12-02 190934.png>)
-![alt text](<../Screenshot 2026-12-02 191009.png>)
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
